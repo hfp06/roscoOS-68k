@@ -8,6 +8,9 @@
 | Depuis | version 0.9.9 |
 | Cible | ROSCO_M68K Classic v2 (XR68C681), MC68000 16 MHz, 5 Mo |
 
+<img width="735" height="674" alt="rtc7" src="https://github.com/user-attachments/assets/ad1f96ca-a1e8-4e48-b10a-ef1e949006cc" />
+
+
 ## 1. Principe
 
 | Élément | Rôle |
