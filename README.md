@@ -5,6 +5,8 @@ Petit système d'exploitation multitâche d'inspiration OS-9 pour la carte
 
 ![roscoOS au démarrage](docs/images/roscoos_1.png)
 
+https://github.com/user-attachments/assets/a3b2e7b0-7fc3-44c6-a448-afe923725a84
+
 ## Téléchargement
 
 - **Version 0.10.0** — [page des sorties (Releases)](https://github.com/hfp06/roscoOS-68k/releases/latest)
