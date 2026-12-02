@@ -7,6 +7,10 @@
 A small multitasking operating system for the **ROSCO_M68K** (MC68000 / MC68010),
 written in C and 68k assembly.
 
+https://github.com/hfp06/roscoOS-68k/releases#release-v1.0.0
+https://github.com/hfp06/roscoOS-68k/releases/tag/RTC_roscoOS
+
+
 ![roscoOS](roscoOS%201.png)
 
 ## Features
@@ -70,6 +74,9 @@ MIT — see [LICENSE](LICENSE).
 
 Petit système d'exploitation multitâche pour **ROSCO_M68K** (MC68000 / MC68010),
 écrit en C et en assembleur 68k.
+
+https://github.com/hfp06/roscoOS-68k/releases#release-v1.0.0
+https://github.com/hfp06/roscoOS-68k/releases/tag/RTC_roscoOS
 
 ## Fonctionnalités
 
