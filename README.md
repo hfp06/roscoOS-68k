@@ -5,7 +5,7 @@ Petit système d'exploitation multitâche d'inspiration OS-9 pour la carte
 
 ![roscoOS au démarrage](docs/images/roscoos_1.png)
 
-https://github.com/user-attachments/assets/a3b2e7b0-7fc3-44c6-a448-afe923725a84
+https://github.com/user-attachments/assets/0909dd4e-1270-47a1-96ee-b5639531fb54
 
 ## Téléchargement
 
