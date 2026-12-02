@@ -1,4 +1,12 @@
-## Validation 68030 (émulation) — 22/11/2026
+# Validation 68030 (émulation)
+
+[← Retour à l'accueil](../README.md)
+
+![Boot roscoOS sur 68030](captures/roscoos_68030_5M_20261122.png)
+
+> Validation réalisée avec la version **0.9.7** (77 168 o). À refaire avec la 0.10.0.
+
+## Détail des résultats
 
 Le binaire `roscoos400000.bin` est inchangé (77 168 o, md5 0daeba85).
 Cette mise à jour documente la validation du chemin des frames d'exception

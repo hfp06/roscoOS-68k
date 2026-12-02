@@ -3,10 +3,8 @@
 Petit système d'exploitation multitâche d'inspiration OS-9 pour la carte
 **ROSCO_M68K Classic** (MC68000 / MC68010), écrit en C et en assembleur 68k.
 
-[![Dernière version](https://img.shields.io/github/v/release/hfp06/roscoOS-68k?label=version)](https://github.com/hfp06/roscoOS-68k/releases/latest)
-
 ![roscoOS au démarrage](docs/images/roscoos_1.png)
- 
+
 ## Téléchargement
 
 - **Version 0.10.0** — [page des sorties (Releases)](https://github.com/hfp06/roscoOS-68k/releases/latest)
@@ -22,16 +20,17 @@ Petit système d'exploitation multitâche d'inspiration OS-9 pour la carte
 - **FatFs sur carte SD** : lecture **et** écriture
 - Modèle de CPU et fréquence lus dans le SDB du firmware — aucune valeur codée en dur
 - Fonctionne sur un firmware **Classic 2.42 d'origine** : aucune modification des ROMs
-- **RTC DS3231** via Arduino Pro Mini (voie B du DUART, 115200 bauds) : `rtc`, `rtc sync`, `rtc set`, recalage au démarrage
+- **RTC DS3231** via Arduino Pro Mini (voie B du DUART, 115200 bauds) :
+  `rtc`, `rtc sync`, `rtc set`, recalage automatique au démarrage
 - Programmes natifs : BASIC V4.0, mini-edit, hello, guess, busy, programmes de test
 
 ## Configuration requise
 
-| | |
+| Élément | Valeur |
 |---|---|
-| RAM | **5 Mo recommandé** (4 Mo minimum — le noyau est linké à 0x400000) |
-| CPU | MC68000 ou MC68010, validés à 10, 12 et 16 MHz |
-| Firmware | ROSCO_M68K **Classic 2.42, d'origine** — ne pas modifier les ROMs |
+| RAM | 5 Mo recommandé (4 Mo minimum — le noyau est linké à 0x400000) |
+| Processeur | MC68000 ou MC68010, validés à 10, 12 et 16 MHz |
+| Micrologiciel | ROSCO_M68K **Classic 2.42, d'origine** — ne pas modifier les ROMs |
 | Stockage | carte SD, partition 1 (FAT) |
 
 ## Démarrage rapide
@@ -58,9 +57,9 @@ Puis dans le shell : `help`, `ver`, `mem`, `ps`.
 | Document | Contenu |
 |---|---|
 | [docs/FICHIERS.md](docs/FICHIERS.md) | Liste des binaires et programmes fournis |
+| [docs/MULTITACHE.md](docs/MULTITACHE.md) | Validation sur 68030 émulé (0.9.7) |
 | [docs/RTC.md](docs/RTC.md) | Module RTC DS3231 : matériel, câblage, protocole, dépannage |
 | [docs/TESTING.md](docs/TESTING.md) | Procédure de test et sorties attendues |
-| [docs/EMULATEUR_68030.md](docs/EMULATEUR_68030.md) | Valider roscoOS sur un 68030 émulé |
 | [CHANGELOG.md](CHANGELOG.md) | Historique des versions |
 
 ## Problèmes connus
@@ -74,6 +73,6 @@ Puis dans le shell : `help`, `ver`, `mem`, `ps`.
 
 ## Licence
 
-MIT — voir [LICENCE](LICENCE).
+MIT — voir [LICENSE](LICENSE).
 
 Le code source n'est pas distribué dans ce dépôt.

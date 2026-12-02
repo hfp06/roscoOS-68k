@@ -1,32 +1,4 @@
-## roscoOS/68k v0.10.0
-
-### Nouveautés
-- Horloge temps réel DS3231 via Arduino Pro Mini (voie B du DUART, 115200) :
-  commandes `rtc`, `rtc sync`, `rtc set`, recalage automatique au démarrage.
-  Documentation : `docs/RTC.md`
-- Version et empreinte de build : `ver` affiche la version et un identifiant
-  date + hash des sources ; la bannière affiche la version.
-- `touch` (création sans écrasement) et `wc` (lignes / mots / octets, avec total).
-
-### Corrections
-- `rm` n'annonce plus « 1 fichier supprimé » quand le fichier n'existe pas.
-
-### Divers
-- `dir` / `ls` et `type` / `cat` acceptent plusieurs arguments.
-- `&&` et `||` ne sont pas inclus dans cette version.
-
-### Binaire
-- `ROSCODE1.bin` = 82 608 octets
-- md5 = 676eee1588d54d056aa89fdb8ae1048d
-
-
 # Module RTC DS3231
-
-
-<img width="735" height="674" alt="rtc7" src="https://github.com/user-attachments/assets/003018d5-5a80-4d41-984a-97007e4675da" />
-
-<img width="4000" height="3000" alt="rtc4" src="https://github.com/user-attachments/assets/bd4184b7-c475-4f7f-8100-0b14c4497c7b" />
-
 
 | | |
 |---|---|
@@ -84,7 +56,6 @@ roscoOS n'échange que du texte : aucun pilote I²C dans l'OS.
 | `images/rtc4.jpg` | Câblage sur J2 |
 | `images/rtc5.jpg` | Câblage I²C (A4/A5) |
 | `images/rtc6.jpg` | Connexion DS3231 |
-| `images/rtc7.jpg` | roscoOS |
 
 ## 4. Alimentation
 
