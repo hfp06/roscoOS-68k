@@ -31,6 +31,10 @@ roscoOS n'échange que du texte : aucun pilote I²C dans l'OS.
 | Alimentation | +5 V (support micro SD ou J2), GND commun |
 | Pull-up I²C | déjà sur le module |
 
+<img width="326" height="676" alt="rtc1" src="https://github.com/user-attachments/assets/acd7733f-aa71-4af7-b004-6c6a356b0d5c" />
+<img width="206" height="375" alt="rtc2" src="https://github.com/user-attachments/assets/d1f3a2cc-2e8a-40a0-89f7-ca5e84a23df2" />
+
+
 ## 3. Câblage
 
 ### 3.1 J2 ↔ Arduino 5 V
@@ -42,6 +46,10 @@ roscoOS n'échange que du texte : aucun pilote I²C dans l'OS.
 | Flèche entrante (RX) | TXO | |
 | Flèche sortante (TX) | RXI | |
 
+<img width="4000" height="3000" alt="rtc3" src="https://github.com/user-attachments/assets/62b7fe62-54c3-4f4d-a3d9-781f57a53aa6" />
+<img width="4000" height="3000" alt="rtc4" src="https://github.com/user-attachments/assets/111f6812-ce18-4004-9985-bc8bd3e94008" />
+
+
 ### 3.2 Arduino 5 V ↔ DS3231
 
 | DS3231 | Arduino |
@@ -50,6 +58,10 @@ roscoOS n'échange que du texte : aucun pilote I²C dans l'OS.
 | VCC | VCC |
 | SDA | A4 |
 | SCL | A5 |
+
+<img width="4000" height="3000" alt="rtc5" src="https://github.com/user-attachments/assets/523c3f48-c40c-4752-9b37-1fd13eaa4b29" />
+<img width="4000" height="3000" alt="rtc6" src="https://github.com/user-attachments/assets/59f16a3d-5776-489d-9c50-c7e9f68ccdb4" />
+
 
 ### 3.3 Photos
 
