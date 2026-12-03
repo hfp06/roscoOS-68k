@@ -123,6 +123,17 @@ roscoOS n'échange que du texte : aucun pilote I²C dans l'OS.
 | `rtc sync` | recale l'horloge système sur le DS3231 |
 | `rtc set AAAA-MM-JJ HH:MM:SS` | écrit le DS3231 et recale l'horloge |
 
+**Précisions**
+
+- Un `rtc sync` (ou un `rtc set`) recale l'horloge système **et**
+  l'horodatage des fichiers : c'est lui qui alimente `time_set_epoch()`,
+  utilisé ensuite par `get_fattime()`.
+- Les fichiers créés **avant** ce recalage portent la date de compilation
+  (ou une date invalide, affichée `-` dans `dir`).
+- `rtc` seul ne modifie rien : il lit la date, l'heure, le statut et la
+  température, sans toucher à l'horodatage.
+- Depuis la 0.11.0, `dir` et `ls` affichent `AAAA-MM-JJ HH:MM` avant la taille.
+
 ## 8. Sans module
 
 | Cas | Comportement |
