@@ -53,6 +53,7 @@ Pile vide : `RTC : heure non reglee [...] - pile vide ?`.
 | `touch essai.txt` | fichier créé ; un second `touch` ne l'écrase pas |
 | `wc <fichier texte>` | lignes, mots, octets, puis un total |
 | `rm inexistant.txt` | message d'erreur, **aucun** « 1 fichier supprimé » |
+| `rtc sync` puis `touch essai.txt` | `dir` affiche la date et l'heure du jour (noyau 0.11.0) |
 
 `&&` et `||` ne font pas partie de cette version : ne pas les tester.
 

@@ -17,6 +17,26 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
   (`ecriture incomplete`, fichier destination vidé)
 
 
+## [0.11.0] - 2026-12-03
+
+### Ajouté
+- Horodatage FAT des fichiers : `get_fattime()` alimenté par la RTC DS3231
+  via le module noyau `kernel/rtc_time.c` (`FF_FS_NORTC = 0`).
+- Affichage de la date et de l'heure dans `dir` / `ls`, au format
+  `AAAA-MM-JJ HH:MM`, avant la taille.
+- `fs_dirent_t` transporte `fdate`/`ftime` ; `fs_format_datetime()` les décode.
+
+### Modifié
+- La conversion epoch -> date civile n'est plus faite dans `get_fattime()` :
+  elle était trop profonde dans la chaîne d'appel de `f_open()` et bloquait
+  la machine. Elle est désormais faite une seule fois dans `time_set_epoch()`.
+
+### Notes
+- Repli sur la date de compilation si la RTC n'est pas réglée.
+- Limite connue : la date stockée ne franchit pas minuit sans re-synchronisation.
+- `touch` sur un fichier existant ne met pas encore à jour sa date
+  (`FF_USE_CHMOD = 0`, donc pas de `f_utime()`).
+
 ## [Unreleased]
 
 ### Prévu
