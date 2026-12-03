@@ -15,7 +15,8 @@ Ce projet vise à explorer les entrailles du Motorola 68000 et à fournir un env
 *   💾 **Support de stockage :** Gestion de carte SD avec système de fichiers FAT (FAT16/FAT32).
 *   🧠 **Multitâche :** Gestionnaire de processus simple.
 *   🛠️ **Outils inclus :** Interpréteur BASIC, éditeur de texte, interpréteur de commandes (shell).
-
+*   📜 **Binaire Compatible :** Avec la gestion des fichiers, ex : BASIC (mbasic_rosco5m.bin)
+*   
 ![roscoOS au démarrage](docs/images/roscoos_1.png)
 
 https://github.com/user-attachments/assets/0909dd4e-1270-47a1-96ee-b5639531fb54
