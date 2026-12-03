@@ -9,6 +9,12 @@
 
 Ce projet vise à explorer les entrailles du Motorola 68000 et à fournir un environnement fonctionnel pour les passionnés de retrocomputing et d'OSDev. Que vous vouliez lancer des binaires ou explorer le code source, ce projet est pour vous.
 
+## ✨ Fonctionnalités clés
+
+*   🖥️ **Bare Metal :** Exécution directe sur matériel (MC68010/68000/68020/68030).
+*   💾 **Support de stockage :** Gestion de carte SD avec système de fichiers FAT (FAT16/FAT32).
+*   🧠 **Multitâche :** Gestionnaire de processus simple.
+*   🛠️ **Outils inclus :** Interpréteur BASIC, éditeur de texte, interpréteur de commandes (shell).
 
 ![roscoOS au démarrage](docs/images/roscoos_1.png)
 
