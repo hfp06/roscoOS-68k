@@ -1,7 +1,9 @@
-# roscoOS/68k
+# roscoOS/68k — Un OS simple et puissant pour ROSCO_m68k
 
-Petit système d'exploitation multitâche d'inspiration OS-9 pour la carte
-**ROSCO_M68K Classic** (MC68000 / MC68010), écrit en C et en assembleur 68k.
+**roscoOS** est un système d'exploitation natif, multitâche d'inspiration OS-9, en cours de développement, écrit en C et en assembleur (MC68000 / MC68010 / MC68020 / MC68030), destiné à la plateforme **ROSCO_m68k (v2.42)**.
+
+Ce projet vise à explorer les entrailles du Motorola 68000 et à fournir un environnement fonctionnel pour les passionnés de retrocomputing et d'OSDev. Que vous vouliez lancer des binaires ou explorer le code source, ce projet est pour vous.
+
 
 ![roscoOS au démarrage](docs/images/roscoos_1.png)
 
