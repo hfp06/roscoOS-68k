@@ -1,9 +1,9 @@
 # roscoOS/68k — Un OS simple et puissant pour ROSCO_m68k
 
-![Statut](https://img.shields.io/badge/Statut-En_d%C3%A9veloppement-orange)
-![Plateforme](https://img.shields.io/badge/Plateforme-ROSCO__m68k-blue)
-![Langage](https://img.shields.io/badge/Langage-C_|_ASM-lightgrey)
-![Licence](https://img.shields.io/badge/Licence-MIT-green)
+[![Statut](https://img.shields.io/badge/Statut-En_d%C3%A9veloppement-orange)](https://github.com/hfp06/roscoOS-68k/commits/main)
+[![Plateforme](https://img.shields.io/badge/Plateforme-ROSCO__m68k-blue)](https://github.com/rosco-m68k/rosco_m68k)
+[![Langage](https://img.shields.io/badge/Langage-C_|_ASM-lightgrey)](https://github.com/hfp06/roscoOS-68k/search?l=c)
+[![Licence](https://img.shields.io/badge/Licence-MIT-green)](https://github.com/hfp06/roscoOS-68k/blob/main/LICENCE)
 
 **roscoOS** est un système d'exploitation natif, multitâche d'inspiration OS-9, en cours de développement, écrit en C et en assembleur (MC68000 / MC68010 / MC68020 / MC68030), destiné à la plateforme **ROSCO_m68k (v2.42)**.
 
