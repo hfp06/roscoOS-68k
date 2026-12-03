@@ -17,6 +17,23 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
   (`ecriture incomplete`, fichier destination vidé)
 
 
+## [0.13.0] - 2026-12-03
+
+### Ajouté
+- `ls` / `dir` : options d'affichage et de tri.
+  - `-l` / `--long` : type, date, taille
+  - `-C` : colonnes (comportement par défaut)
+  - `--format=short|long|columns`
+  - tri par nom (défaut), `-s` taille, `-t` type, `-d` date ;
+    `--sort=name|size|type|date` ; `-r` pour inverser
+  - `-h` / `--help`
+- Tri sur un tableau d'indices (256 entrées) sans copier les structures.
+
+### Notes
+- Le shell réserve ~70 Ko de bss pour la liste ; le Heap 3 passe de ~602 à
+  ~532 Ko.
+- Au-delà de 256 entrées, la liste est limitée et le signale.
+
 ## [0.12.0] - 2026-12-03
 
 ### Ajouté
