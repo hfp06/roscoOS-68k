@@ -8,7 +8,7 @@ Tous les fichiers se copient **à la racine de la partition 1** de la carte SD.
 
 | Fichier | Rôle |
 |---|---|
-| `ROSCODE1.bin` | Noyau roscoOS (fichier de démarrage). 82 608 octets, md5 `676eee1588d54d056aa89fdb8ae1048d` |
+| `ROSCODE1.bin` | Noyau roscoOS (fichier de démarrage). 83 872 octets, md5 `151aca3b6efb63f56fcdc6ef660d7a20` |
 
 ## Programmes
 
