@@ -174,12 +174,12 @@ roscoOS n'échange que du texte : aucun pilote I²C dans l'OS.
 | Plage | 1980-2107 |
 | Fuseau | heure locale, comme le DS3231 (aucune conversion) |
 | Limite connue | la date ne franchit pas minuit sans re-synchronisation |
-| À faire | `touch` sur un fichier existant (`f_utime`, `FF_USE_CHMOD = 1`) |
+| `touch` | met à jour la date d'un fichier existant (`f_utime`, `FF_USE_CHMOD = 1`) |
+| Répertoires | `dir` / `ls` affichent aussi leur date |
 
 ## 12. À venir
 
 | Élément | Détail |
 |---|---|
-| `f_utime()` | mise à jour de la date d'un fichier existant (`FF_USE_CHMOD = 1`) |
 | Minuit | faire avancer la date quand l'horloge passe minuit |
 | Repli | validation sans module branché (date de compilation) |

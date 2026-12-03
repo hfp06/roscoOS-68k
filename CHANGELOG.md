@@ -17,6 +17,18 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
   (`ecriture incomplete`, fichier destination vidé)
 
 
+## [0.12.0] - 2026-12-03
+
+### Ajouté
+- `touch` met à jour la date d'un fichier existant (`f_utime()`,
+  `FF_USE_CHMOD = 1`).
+- `dir` / `ls` affichent aussi la date et l'heure des répertoires.
+- `fs_utime()` dans `kernel/fs.c`.
+
+### Notes
+- Limites inchangées : la date ne franchit pas minuit sans re-synchronisation ;
+  `cp` donne la date de la copie (pas de `cp -p`).
+
 ## [0.11.0] - 2026-12-03
 
 ### Ajouté

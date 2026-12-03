@@ -27,10 +27,10 @@ Découvrez **roscoOS** : Un OS 68k fait maison avec BASIC, FAT et inspiration OS
 
 ## Téléchargement
 
-- **Version 0.11.0** — [page des sorties (Releases)](https://github.com/hfp06/roscoOS-68k/releases/latest)
-- Fichier : `ROSCODE1.bin` — 83 872 octets
-- md5 : `151aca3b6efb63f56fcdc6ef660d7a20`
-- Build : `20261203_1740-42f7233f`
+- **Version 0.12.0** — [page des sorties (Releases)](https://github.com/hfp06/roscoOS-68k/releases/latest)
+- Fichier : `ROSCODE1.bin` — 84 448 octets
+- md5 : `2c4399a8287454895af390835d30b8e7`
+- Build : `20261203_1947-3796def3`
 
 ## Fonctionnalités
 
@@ -63,8 +63,10 @@ Découvrez **roscoOS** : Un OS 68k fait maison avec BASIC, FAT et inspiration OS
 
 Puis dans le shell : `help`, `ver`, `mem`, `ps`.
 
-## Nouveautés 0.11.0
+## Nouveautés 0.12.0
 
+- **`touch` horodaté** : met à jour la date d'un fichier existant (`f_utime`)
+- **Dates des répertoires** : `dir` et `ls` affichent aussi la date des dossiers
 - **Horodatage FAT** : les fichiers créés portent la date et l'heure de la RTC ; `dir` et `ls` affichent `AAAA-MM-JJ HH:MM`
 - **RTC DS3231** intégré : `rtc`, `rtc sync`, `rtc set`, recalage automatique au démarrage
 - **Version et empreinte de build** : `ver` affiche la version et un identifiant date + hash des sources
@@ -90,7 +92,7 @@ Puis dans le shell : `help`, `ver`, `mem`, `ps`.
   La lecture n'est pas affectée.
 - Les cartes **1 Mo** ne sont pas encore supportées (plan mémoire).
 - Le support des frames d'exception 68020/68030 est implémenté mais **pas encore testé sur matériel réel** ;
-  la version 0.9.11 a été validée sur 68030 **émulé**, la 0.11.0 reste à y revalider.
+  la version 0.9.11 a été validée sur 68030 **émulé**, la 0.12.0 reste à y revalider.
 
 ## Licence
 
