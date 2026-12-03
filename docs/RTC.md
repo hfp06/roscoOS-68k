@@ -150,9 +150,25 @@ roscoOS n'échange que du texte : aucun pilote I²C dans l'OS.
 | Toucher `ACR` | casse la console 115200 |
 | Adaptateur USB laissé sur D0 | conflit avec le TXD de la rosco |
 
-## 11. À venir
+## 11. Horodatage des fichiers (depuis 0.11.0)
 
 | Élément | Détail |
 |---|---|
-| `get_fattime()` | horodatage des fichiers sur la carte SD |
-| Compatibilité | FAT32, résolution 2 s, 1980–2107, heure locale |
+| Mécanisme | `get_fattime()` alimenté par la RTC via `kernel/rtc_time.c` |
+| Configuration | `FF_FS_NORTC = 0` dans `libs/fatfs/ffconf.h` |
+| Conversion | faite une seule fois au réglage de l'horloge (`time_set_epoch()`), jamais dans `get_fattime()` |
+| Affichage | `dir` / `ls` affichent `AAAA-MM-JJ HH:MM` avant la taille |
+| Repli sans RTC | date de compilation |
+| Résolution FAT | 2 s |
+| Plage | 1980-2107 |
+| Fuseau | heure locale, comme le DS3231 (aucune conversion) |
+| Limite connue | la date ne franchit pas minuit sans re-synchronisation |
+| À faire | `touch` sur un fichier existant (`f_utime`, `FF_USE_CHMOD = 1`) |
+
+## 12. À venir
+
+| Élément | Détail |
+|---|---|
+| `f_utime()` | mise à jour de la date d'un fichier existant (`FF_USE_CHMOD = 1`) |
+| Minuit | faire avancer la date quand l'horloge passe minuit |
+| Repli | validation sans module branché (date de compilation) |
