@@ -2,6 +2,23 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## BASIC V4.1 - 2026-12-04 (programme natif)
+
+### Ajouté
+- `DATE$` et `TIME$` : lecture de la RTC par l'API programmes v12
+  (`get_datetime`), avec garde-fou `api->version` / `api->size` et repli sur
+  l'horloge de compilation.
+
+### Modifié
+- Une seule lecture de l'horloge par instruction (cache invalidé dans
+  `execute_single_line`).
+- `SETTIME` / `SETDATE` neutralisées : réglage via roscoOS (`rtc set`).
+- Aide et bandeau mis à jour.
+
+### Binaire
+- `mbasic_rosco.bin` (1 Mo) — 90 756 o, md5 `5bd383d81c8d76ae98234c23401a171a`
+- `mbasic_rosco5m.bin` (5 Mo) — 90 756 o, md5 `89a5dd89849ae80345015cec3722074e`
+
 ## [0.14.0] - 2026-12-04
 
 ### Ajouté

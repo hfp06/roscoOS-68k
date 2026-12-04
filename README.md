@@ -42,7 +42,7 @@ Découvrez **roscoOS** : Un OS 68k fait maison avec BASIC, FAT et inspiration OS
 - Fonctionne sur un firmware **Classic 2.42 d'origine** : aucune modification des ROMs
 - **RTC DS3231** via Arduino Pro Mini (voie B du DUART, 115200 bauds) :
   `rtc`, `rtc sync`, `rtc set`, recalage automatique au démarrage
-- Programmes natifs : BASIC V4.0, mini-edit, hello, guess, busy, programmes de test
+- Programmes natifs : BASIC V4.1, mini-edit, hello, guess, busy, programmes de test
 
 ## Configuration requise
 

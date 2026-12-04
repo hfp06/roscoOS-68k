@@ -18,8 +18,8 @@ Tous les fichiers se copient **à la racine de la partition 1** de la carte SD.
 
 | Fichier | Taille | md5 | Rôle |
 |---|---|---|---|
-| `mbasic_rosco5m.bin` | 91 860 o | `2f91c42de381e5f72a88f6e10949863b` | BASIC V4.0 (5 Mo) |
-| `mbasic_rosco.bin` | 91 860 o | `0e04301aa197c68649a62321353b6e71` | BASIC V4.0 (variante 1 Mo, limitée) |
+| `mbasic_rosco5m.bin` | 90 756 o | `89a5dd89849ae80345015cec3722074e` | BASIC V4.1 — DATE$/TIME$ (5 Mo) |
+| `mbasic_rosco.bin` | 90 756 o | `5bd383d81c8d76ae98234c23401a171a` | BASIC V4.1 — DATE$/TIME$ (variante 1 Mo) |
 | `mini-edit5m.bin` | 7 924 o | `0f976193b27173e75e2493d5e6b9dce4` | Éditeur de texte (5 Mo) |
 | `mini-edit.bin` | 7 924 o | `2794f7f371abcc950bd0d1f8c964b6f0` | Éditeur de texte (1 Mo) |
 | `hello.bin` | 1 286 o | `c926269e553108041b41e7bb62548a33` | Programme d'exemple minimal |
