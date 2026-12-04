@@ -75,7 +75,7 @@ Puis dans le shell : `help`, `ver`, `mem`, `ps`.
 - **Plongeurs** : `dir`/`ls` et `type`/`cat` acceptent plusieurs arguments
 - **Nouvelles commandes** : `touch` (création sans écrasement), `wc` (lignes / mots / octets, avec total)
 - **Correction** : `rm` n'annonce plus « 1 fichier supprimé » quand le fichier n'existe pas
-- **Non inclus** : `&&` et `||`
+- **Inclus** : `&&` et `||`
 
 ## Documentation
 
