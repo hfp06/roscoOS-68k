@@ -2,6 +2,20 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## [0.14.0] - 2026-12-04
+
+### Ajouté
+- API programmes v12 (`include/api.h`, ajout en fin de struct) :
+  - `unsigned long (*get_epoch)(void)` ;
+  - `int (*get_datetime)(int*,int*,int*,int*,int*,int*)` : date et heure
+    décomposées, retourne 1 si la RTC est valide, 0 en repli.
+- Les programmes natifs peuvent lire la date et l'heure (base pour BASIC).
+
+### Notes
+- `API_VERSION` passe de 11 à 12 ; les programmes v11 restent compatibles
+  (champs ajoutés à la fin de la structure).
+- `time_seconds()` reste l'uptime depuis le boot, inchangé.
+
 ## [0.13.3] - 2026-12-04
 
 ### Corrigé
