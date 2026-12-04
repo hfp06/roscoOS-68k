@@ -2,7 +2,7 @@
 
 [← Retour à l'accueil](../README.md)
 
-Noyau **0.13.0** — build `20261203_2048-9dab0e6d` — horodatage FAT, dates dans `dir`,
+Noyau **0.13.3** — build `20261204_1656-7a89d338` — horodatage FAT, dates dans `dir`,
 `touch` horodaté.
 
 Tous les fichiers se copient **à la racine de la partition 1** de la carte SD.
@@ -11,8 +11,8 @@ Tous les fichiers se copient **à la racine de la partition 1** de la carte SD.
 
 | Fichier | Taille | md5 | Rôle |
 |---|---|---|---|
-| `ROSCODE1.bin` | 86 784 o | `6728c4d0941a631fd0a359632d89e98e` | Noyau roscoOS 0.13.0 — fichier de démarrage (SD, partition 1) |
-| `roscoos400000.bin` | 86 784 o | `6728c4d0941a631fd0a359632d89e98e` | Même noyau, build dev lié à 0x400000 |
+| `ROSCODE1.bin` | 84 948 o | `340da8b6815f426d11f7d904322dfc2d` | Noyau roscoOS 0.13.3 — fichier de démarrage (SD, partition 1) |
+| `roscoos400000.bin` | 84 948 o | `340da8b6815f426d11f7d904322dfc2d` | Même noyau, build dev lié à 0x400000 |
 
 ## Programmes
 

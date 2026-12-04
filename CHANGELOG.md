@@ -2,6 +2,21 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## [0.13.3] - 2026-12-04
+
+### Corrigé
+- Clavier : l'éditeur lit le DUART voie A directement (`SRA 0x00F00003`,
+  `RHRA 0x00F00007`) au lieu de `getchar()` / `trap #14`, qui perdait parfois
+  l'octet `ESC` des séquences fléchées (`[C`/`[D` insérés comme du texte).
+- `&&` / `||` : shell compilé en `-O1` (`-O2` crashait sur vrai 68000) ;
+  `dir`/`ls` signalent l'échec quand un motif ne correspond à rien.
+- Passage de minuit : la date FAT avance (jour, mois, année bissextile).
+- Driver RTC : échéance absolue 2 s, 50 ms par caractère, sortie si tampon plein.
+
+### Connu
+- Ligne de saisie > 80 colonnes : `Home` puis `End` peut dédoubler visuellement
+  la première ligne (ticket #139, cosmétique).
+
 ## [0.13.0] - 2026-12-03
 
 ### Ajouté
