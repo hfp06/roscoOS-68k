@@ -19,7 +19,7 @@ Ce projet vise à explorer les entrailles du Motorola 68000 et à fournir un env
     
 ![roscoOS au démarrage](docs/images/roscoOS_V0-15-0.jpg)
 
-https://github.com/user-attachments/assets/0909dd4e-1270-47a1-96ee-b5639531fb54
+https://github.com/user-attachments/assets/84aa70eb-3b9f-4b7b-b7e7-5ac762d286f4
 
 Découvrez **roscoOS** : Un OS 68k fait maison avec BASIC, FAT et inspiration OS-9 !"
 "Après 6 mois de développement en C et Assembleur, je suis fier de partager l'avancement de roscoOS pour le ROSCO_m68k. Au programme : support FAT32, un shell, un éditeur de texte, un interpréteur BASIC, et le support du multitâche. C'est un projet passionné pour tous ceux qui aiment mettre les mains dans le 68000. N'hésitez pas à jeter un œil au code, à tester les binaires ou à me donner vos retours !
