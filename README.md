@@ -27,10 +27,10 @@ Découvrez **roscoOS** : Un OS 68k fait maison avec BASIC, FAT et inspiration OS
 
 ## Téléchargement
 
-- **Version 0.14.0** — [page des sorties (Releases)](https://github.com/hfp06/roscoOS-68k/releases/latest)
-- Fichier : `ROSCODE1.bin` — 85 812 octets
-- md5 : `8fe93ba8d4256042dcefd111ba450856`
-- Build : `20261204_2026-69a26ae6`
+- **Version 0.15.0** — [page des sorties (Releases)](https://github.com/hfp06/roscoOS-68k/releases/latest)
+- Fichier : `ROSCODE1.bin` — 93 004 octets
+- md5 : `e962608216e0e16a16d6a5237002b2ba`
+- Build : `20261206_1301-2d2badac`
 
 ## Fonctionnalités
 
@@ -63,11 +63,23 @@ Découvrez **roscoOS** : Un OS 68k fait maison avec BASIC, FAT et inspiration OS
 
 Puis dans le shell : `help`, `ver`, `mem`, `ps`.
 
-## Nouveautés 0.14.0
+## Nouveautés 0.15.0
+
+- **`ls` / `dir` refaits** : colonnes calculées par colonne (repli vertical, 78 caractères max)
+- **Options de `ls` / `dir`** : `-l`, `-C`, `-1`, `-t`, `-S`/`-s`, `-d`, `-r`, `--sort=`, `--format=`, `--help`
+- **Scripts `.sh`** : `sh [-x] [-p] FICHIER.SH`, `proc`, exécution directe, `#` commentaires, `$0`-`$9`
+- **`pause` / `pause N`** et mode pas à pas `-p`
+- **Couleurs ANSI** pour `echo` et `color` (styles, couleurs vives, 256)
+- Inclus depuis la 0.14.0 : API programmes v12 (`get_datetime`), RTC DS3231, horodatage FAT, `touch`, `wc`
 
 - **API programmes v12** : `get_datetime()` et `get_epoch()` — les programmes natifs peuvent lire la date et l'heure de la RTC
 - **Clavier** : lecture directe du DUART, flèches et Suppr fiables ; `&&`/`||` corrigés ; date FAT qui franchit minuit
-- **Options de `ls` / `dir`** : `-l` (détail), `-C` (colonnes), tris `-s` taille, `-t` type, `-d` date, `-r` inverse, `--sort=`, `--format=`, `--help`
+- **`ls` / `dir` en colonnes** : largeur calculée par colonne, comme `ls` sous Linux ; un nom long n'impose plus une seule colonne à toute la liste
+- **Lettres alignées sur `ls(1)`** : `-l` détail, `-C` colonnes, `-1` une par ligne, `-t` date (récent d'abord), `-S`/`-s` taille (gros d'abord), `-d` le répertoire lui-même, `-r` inverse
+- **`-l` en attributs** : `total`, attributs FAT (`drw`, `-rw`, `-r-`), taille alignée, date, nom — jamais de faux droits `rwx`
+- **Scripts `.sh`** : `sh`/`proc`/`FICHIER.SH`, `-x` (trace), `-p` (arrêt après chaque commande), `$0`-`$9`
+- **Temporisations** : `pause` (une touche) et `pause N` (secondes), sans bloquer les autres tâches
+- **Couleurs** : `echo -c "BOLD RED" texte`, `echo -n`, `color NOM|off` ; styles, 8 couleurs, vives et 256 nommées ; aucun code ANSI quand la sortie est redirigée
 - **`touch` horodaté** : met à jour la date d'un fichier existant (`f_utime`)
 - **Dates des répertoires** : `dir` et `ls` affichent aussi la date des dossiers
 - **Horodatage FAT** : les fichiers créés portent la date et l'heure de la RTC ; `dir` et `ls` affichent `AAAA-MM-JJ HH:MM`
@@ -95,7 +107,7 @@ Puis dans le shell : `help`, `ver`, `mem`, `ps`.
   La lecture n'est pas affectée.
 - Les cartes **1 Mo** ne sont pas encore supportées (plan mémoire).
 - Le support des frames d'exception 68020/68030 est implémenté mais **pas encore testé sur matériel réel** ;
-  la version 0.9.11 a été validée sur 68030 **émulé**, la 0.14.0 reste à y revalider.
+  la version 0.15.0 a été rejouée sur 68030 **émulé** pendant le développement.
 
 ## Licence
 

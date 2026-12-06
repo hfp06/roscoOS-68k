@@ -19,6 +19,42 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 - `mbasic_rosco.bin` (1 Mo) — 90 756 o, md5 `5bd383d81c8d76ae98234c23401a171a`
 - `mbasic_rosco5m.bin` (5 Mo) — 90 756 o, md5 `89a5dd89849ae80345015cec3722074e`
 
+## [0.15.0] - 2026-12-06
+
+### Ajouté
+- **Scripts `.sh`** : `sh [-x] [-p] FICHIER.SH [args]`, `proc` (nom OS-9) et
+  exécution directe d'un `FICHIER.SH` ; lignes `#` et lignes vides ignorées,
+  CRLF/LF/CR acceptés ; imbrication jusqu'à 4 niveaux.
+- **Paramètres `$0`-`$9`** : substitution textuelle avant exécution
+  (`$0` = nom du script), stockage par profondeur d'imbrication.
+- **`pause` / `pause N`** : attente d'une touche ou temporisation en secondes
+  (`sched_task_sleep`, la tâche dort) ; option `-p` pour s'arrêter après chaque
+  commande d'un script.
+- **Couleurs ANSI** : `echo -c "BOLD RED" texte`, `echo -c bold+red texte`,
+  `echo -n`, `color NOM` (défaut) et `color off` ; styles `bold`, `italic`,
+  `underline`, `bright` ; 8 couleurs de base, vives (90-97) et 256 nommées
+  (`orange pink purple gold lime teal`). Aucun code ANSI si la sortie est redirigée.
+- **`-l` en attributs FAT** : ligne `total`, attributs `drw`/`-rw`/`-r-`, taille
+  alignée à droite, date, nom (champ `fatt` ajouté à `fs_dirent_t`).
+
+### Modifié
+- **`ls`/`dir` en vraies colonnes** : largeur calculée par colonne, remplissage
+  vertical, recherche du maximum de colonnes tenant en 78 caractères.
+- **Lettres d'options alignées sur `ls(1)`** : `-t` = tri par date (récent d'abord),
+  `-d` = le répertoire lui-même, `-S`/`-s` = tri par taille (gros d'abord),
+  `-1` = une entrée par ligne ; `-a`/`-p`/`-F` acceptés sans effet.
+  L'ancien tri par type reste disponible via `--sort=type`.
+
+### Corrigé
+- Espace parasite en fin de segment après un `>` ou un `&&`
+  (`echo a && echo b` affichait « a » avec une espace, `echo x > f` écrivait « x »).
+- Les noms de couleur `black` et `blue` étaient refusés (le préfixe « gras » `b`
+  de l'ancienne syntaxe les avalait).
+
+### Binaire
+- `ROSCODE1.bin` / `roscoos400000.bin` — 93 004 o, md5 `e962608216e0e16a16d6a5237002b2ba`,
+  build `20261206_1301-2d2badac` ; validé sur MC68000 réel 16 MHz et 68030 émulé.
+
 ## [0.14.0] - 2026-12-04
 
 ### Ajouté
