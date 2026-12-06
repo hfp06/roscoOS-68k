@@ -1,7 +1,3 @@
-
-
-
-
 # roscoOS/68k — Un OS simple et puissant pour ROSCO_m68k
 
 [![Statut](https://img.shields.io/badge/Statut-En_d%C3%A9veloppement-orange)](https://github.com/hfp06/roscoOS-68k/commits/main)
