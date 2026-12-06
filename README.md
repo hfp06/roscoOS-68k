@@ -27,10 +27,10 @@ Découvrez **roscoOS** : Un OS 68k fait maison avec BASIC, FAT et inspiration OS
 
 ## Téléchargement
 
-- **Version 0.15.0** — [page des sorties (Releases)](https://github.com/hfp06/roscoOS-68k/releases/latest)
-- Fichier : `ROSCODE1.bin` — 93 004 octets
-- md5 : `e962608216e0e16a16d6a5237002b2ba`
-- Build : `20261206_1301-2d2badac`
+- **Version 0.16.0** — [page des sorties (Releases)](https://github.com/hfp06/roscoOS-68k/releases/latest)
+- Fichier : `ROSCODE1.bin` — 109 552 octets
+- md5 : `d76551b25fe8aec975a275c4d7f719c0`
+- Build : `20261206_1739-b2a67c3a`
 
 ## Fonctionnalités
 
@@ -62,6 +62,16 @@ Découvrez **roscoOS** : Un OS 68k fait maison avec BASIC, FAT et inspiration OS
 5. Redémarrer. La bannière affiche le vrai CPU et sa fréquence, ex. `MC68000 @ 16.0 MHz`.
 
 Puis dans le shell : `help`, `ver`, `mem`, `ps`.
+
+## Nouveautés 0.16.0
+
+- **`ls` coloré** : répertoire bleu gras, `.bin` vert, `.sh` cyan — et rien d'autre, pour rester lisible ; `--color=never|auto|always`
+- **`df`** : espace total / utilisé / libre, en Ko et Mo, avec séparateurs de milliers
+- **`md5 FICHIER...`** : empreinte identique à `md5sum`, pour vérifier une copie **sans passer par le PC** (≈ 7 s pour 106 Ko sur un 68000 à 16 MHz)
+- **`type -p FICHIER`** : lecture page par page (22 lignes), `q` pour quitter
+- **`rm -r DIR`** : supprime un répertoire et son contenu, avec refus de la racine
+- **Aide par commande** : `help COMMANDE` (détail et exemples) et `COMMANDE -h` (résumé)
+- Corrections : débordement 32 bits de `df` sur carte > 4 Go, empreinte `Build` périmée, priorité d'opérateurs dans la lecture des fichiers
 
 ## Nouveautés 0.15.0
 

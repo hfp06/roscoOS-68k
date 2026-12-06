@@ -19,6 +19,35 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 - `mbasic_rosco.bin` (1 Mo) — 90 756 o, md5 `5bd383d81c8d76ae98234c23401a171a`
 - `mbasic_rosco5m.bin` (5 Mo) — 90 756 o, md5 `89a5dd89849ae80345015cec3722074e`
 
+## [0.16.0] - 2026-12-06
+
+### Ajouté
+- **`df`** : espace total, utilisé et libre de la carte (`fs_getfree()` sur
+  `f_getfree`), avec séparateurs de milliers et total en Mo.
+- **`md5 FICHIER...` / `md5 MOTIF`** : empreinte MD5 (RFC 1321) au format
+  `md5sum`, pour vérifier une copie directement sur la machine.
+- **`type -p [N] FICHIER`** : affichage page par page (22 lignes par défaut,
+  `q` ou Échap pour quitter), sans toucher au chemin normal de `type`.
+- **`rm -r DIR`** : suppression récursive d'un répertoire et de son contenu,
+  avec refus explicite de la racine.
+- **`ls` coloré** : répertoire bleu gras, `.bin` vert, `.sh` cyan ;
+  `--color=never|auto|always`, `auto` par défaut (aucune couleur en redirection).
+- **Aide par commande** : `help COMMANDE` (rôle, syntaxe, précision, exemples,
+  « voir aussi ») et `COMMANDE -h` (résumé), renvois croisés entre pages ;
+  pages détaillées pour `ls`/`dir`, `sh`/`proc` et `echo`.
+
+### Corrigé
+- `df` : `clusters × octets_par_cluster` débordait le 32 bits au-delà de ~4 Go
+  (une carte 16 Go affichait 3,5 Go). Conversion en Ko avant multiplication.
+- `md5` : priorité d'opérateurs dans `while ((n = read(...) > 0))`, qui ne
+  hachait qu'un octet par lecture.
+- `build.sh` vérifie désormais que l'empreinte `BUILD_ID` du binaire est bien la
+  courante, et recompile `shell.o` sinon (`ver` pouvait afficher une empreinte périmée).
+
+### Binaire
+- `ROSCODE1.bin` / `roscoos400000.bin` — 109 552 o, md5 `d76551b25fe8aec975a275c4d7f719c0`,
+  build `20261206_1739-b2a67c3a` ; validé sur MC68000 réel 16 MHz.
+
 ## [0.15.0] - 2026-12-06
 
 ### Ajouté
