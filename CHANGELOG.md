@@ -2,6 +2,59 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## BASIC V4.2 - 2026-12-09 (programme natif)
+
+### Ajouté
+- **`LOCATE ligne, colonne`** : positionnement du curseur (base 1, écran
+  80 × 24), met à jour `POS`. Permet menus, tableaux et animations.
+- **`TIMER`** : compteur du noyau, 100 unités par seconde (1 unité = 10 ms).
+- **`EDITPROG`** : parcours du programme aux flèches (14 lignes par écran,
+  ligne courante en vidéo inverse), `Entrée` pour modifier, `SUPP` pour
+  supprimer (avec confirmation), `Q` ou `Ctrl+X` pour sortir, `DÉBUT`/`FIN`.
+- **104 fiches d'aide** (`HELP CMD` et `CMD -h`) : commandes, maths, chaînes,
+  utilitaires.
+- **`DEMO_BASIC.BAS`** : démonstration commentée (calculs, chaînes, boucles,
+  `DATA`/`READ`, animation `LOCATE`+`TIMER`, liste des fonctions).
+- `docs/ROADMAP_BASIC.md` : ce qui reste à faire (ON ERROR, DEF PROC,
+  fichiers de données, ELSEIF/CASE, `^`, INKEY$ étendu).
+
+### Corrigé
+- **Arithmétique en virgule fixe** : produits intermédiaires sur 64 bits
+  (`fixed_core.h`). `10000*10`, `10000/10` et `SQR(4096)` étaient faux
+  (débordement 32 bits) ; ils sont justes sur toute la plage, avec saturation
+  à ±2 147 483,647 et arrondi au millième.
+- **`LOG`, `LOG10`, `EXP`, `ATAN`** réécrits (`math_lib.h`) : réduction
+  binaire + série, précision vérifiée sur 60 000 valeurs par fonction.
+  `ATAN` était faux au-delà de |x| > 1.
+- **Division entière** `__divsi3` par décalages (l'ancienne soustrayait en
+  boucle, d'où la lenteur historique du calcul).
+- **`SLEEP`** utilise l'horloge : `SLEEP 1` dure exactement 100 ticks.
+- **Clavier lu directement au DUART** : le `trap #14` du firmware perdait
+  l'ESC (`[2~` s'affichait dans la ligne) et ramenait SUPP (`0x7F`) à
+  retour arrière (`0x08`).
+- **Éditeur de ligne** : flèches, DÉBUT/FIN, INS, SUPP, insertion au milieu.
+- **`kb_wait_char`** n'utilise plus `delay_ms(1)`, qui endormait la tâche
+  pour 0 tick et figeait le BASIC.
+- **`EDITPROG`** : le défilement ne sort plus du programme (ESC n'y quitte
+  plus), une seule ligne reste en vidéo inverse, et un tampon logiciel de
+  32 octets évite de perdre les séquences pendant le redessin.
+
+### Binaire
+- `mbasic_rosco.bin` (1 Mo) — 118 472 o, md5 `69a523d26488907b5f6e4ff50e383ea0`
+- `mbasic_rosco5m.bin` (5 Mo) — 118 472 o, md5 `e8a4e122f5b6caf57fda30d337c6b7b3`
+
+## [0.16.1] - 2026-12-09
+
+### Corrigé
+- **Touche SUPPR dans le shell et mini-edit** : `read_key` ramenait `0x7F`
+  (DEL) à `0x08` (BS) ; elle renvoie désormais `KEY_DEL`, et les deux
+  éditeurs suppriment le caractère **sous** le curseur.
+- Documentation : `docs/ROADMAP_BASIC.md` ajouté, `docs/FICHIERS.md` mis à jour.
+
+### Binaire
+- `ROSCODE1.bin` / `roscoos400000.bin` — 109 488 o,
+  md5 `5d1c01adc9f655daf37ebe943a771500`, build `20261209_1834-337e78c1`.
+
 ## BASIC V4.1 - 2026-12-04 (programme natif)
 
 ### Ajouté

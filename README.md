@@ -15,6 +15,9 @@ Ce projet vise à explorer les entrailles du Motorola 68000 et à fournir un env
 *   💾 **Support de stockage :** Gestion de carte SD avec système de fichiers FAT (FAT16/FAT32).
 *   🧠 **Multitâche :** Gestionnaire de processus simple.
 *   🛠️ **Outils inclus :** Interpréteur BASIC, éditeur de texte, interpréteur de commandes (shell).
+*   🧮 **BASIC V4.2 :** 104 fiches d'aide (`HELP CMD`), `LOCATE` et `TIMER`,
+    éditeur de programme `EDITPROG`, arithmétique virgule fixe corrigée
+    (`SQR`, `LOG`, `EXP`, `ATAN`…), démonstration fournie (`DEMO_BASIC.BAS`).
 *   📜 **Binaire Compatible :** Avec la gestion des fichiers, ex : BASIC (mbasic_rosco5m.bin)
     
 ![roscoOS au démarrage](docs/images/roscoOS_V0-15-0.jpg)
@@ -27,10 +30,14 @@ Découvrez **roscoOS** : Un OS 68k fait maison avec BASIC, FAT et inspiration OS
 
 ## Téléchargement
 
-- **Version 0.16.0** — [page des sorties (Releases)](https://github.com/hfp06/roscoOS-68k/releases/latest)
-- Fichier : `ROSCODE1.bin` — 109 552 octets
-- md5 : `d76551b25fe8aec975a275c4d7f719c0`
-- Build : `20261206_1739-b2a67c3a`
+- **Version 0.16.1** — [page des sorties (Releases)](https://github.com/hfp06/roscoOS-68k/releases/latest)
+- Fichier : `ROSCODE1.bin` — 109 488 octets
+- md5 : `5d1c01adc9f655daf37ebe943a771500`
+- Build : `20261209_1834-337e78c1`
+- BASIC **V4.2** : `mbasic_rosco5m.bin` — 118 472 o,
+  md5 `e8a4e122f5b6caf57fda30d337c6b7b3`
+- Démonstration BASIC : `DEMO_BASIC.BAS` (à charger par `LOAD`)
+- Ce qui reste à faire dans le BASIC : [docs/ROADMAP_BASIC.md](docs/ROADMAP_BASIC.md)
 
 ## Fonctionnalités
 

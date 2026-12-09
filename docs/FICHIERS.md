@@ -2,8 +2,9 @@
 
 [← Retour à l'accueil](../README.md)
 
-Noyau **0.16.0** — build `20261206_1739-b2a67c3a` — `df`, `md5`, `type -p`, `rm -r`,
-`ls` coloré, aide par commande.
+Noyau **0.16.1** — build `20261209_1834-337e78c1` — SUPPR corrigée dans le shell et
+mini-edit ; BASIC **V4.2** (arithmétique corrigée, `LOCATE`, `TIMER`, `EDITPROG`,
+104 fiches d'aide, `DEMO_BASIC.BAS`).
 
 Tous les fichiers se copient **à la racine de la partition 1** de la carte SD.
 
@@ -11,17 +12,18 @@ Tous les fichiers se copient **à la racine de la partition 1** de la carte SD.
 
 | Fichier | Taille | md5 | Rôle |
 |---|---|---|---|
-| `ROSCODE1.bin` | 109 552 o | `d76551b25fe8aec975a275c4d7f719c0` | Noyau roscoOS 0.16.0 — fichier de démarrage (SD, partition 1) |
-| `roscoos400000.bin` | 109 552 o | `d76551b25fe8aec975a275c4d7f719c0` | Même noyau, build dev lié à 0x400000 |
+| `ROSCODE1.bin` | 109 488 o | `5d1c01adc9f655daf37ebe943a771500` | Noyau roscoOS 0.16.1 — fichier de démarrage (SD, partition 1) |
+| `roscoos400000.bin` | 109 488 o | `5d1c01adc9f655daf37ebe943a771500` | Même noyau, build dev lié à 0x400000 |
 
 ## Programmes
 
 | Fichier | Taille | md5 | Rôle |
 |---|---|---|---|
-| `mbasic_rosco5m.bin` | 90 756 o | `89a5dd89849ae80345015cec3722074e` | BASIC V4.1 — DATE$/TIME$ (5 Mo) |
-| `mbasic_rosco.bin` | 90 756 o | `5bd383d81c8d76ae98234c23401a171a` | BASIC V4.1 — DATE$/TIME$ (variante 1 Mo) |
-| `mini-edit5m.bin` | 7 924 o | `0f976193b27173e75e2493d5e6b9dce4` | Éditeur de texte (5 Mo) |
-| `mini-edit.bin` | 7 924 o | `2794f7f371abcc950bd0d1f8c964b6f0` | Éditeur de texte (1 Mo) |
+| `mbasic_rosco5m.bin` | 118 472 o | `e8a4e122f5b6caf57fda30d337c6b7b3` | BASIC V4.2 — `LOCATE`, `TIMER`, `EDITPROG`, 104 fiches (5 Mo) |
+| `mbasic_rosco.bin` | 118 472 o | `69a523d26488907b5f6e4ff50e383ea0` | BASIC V4.2 (variante 1 Mo) |
+| `DEMO_BASIC.BAS` | 2 979 o | — | Démonstration BASIC commentée, à charger par `LOAD` |
+| `mini-edit5m.bin` | 7 928 o | `305505497e20270ee61bdea80e138cf7` | Éditeur de texte, SUPPR corrigée (5 Mo) |
+| `mini-edit.bin` | 7 928 o | `40f58c9f336e6a64af41c7789839d5ad` | Éditeur de texte, SUPPR corrigée (1 Mo) |
 | `hello.bin` | 1 286 o | `c926269e553108041b41e7bb62548a33` | Programme d'exemple minimal |
 | `guess.bin` | 1 520 o | `62ee783ba40f14780d0a6e309add2764` | Jeu de devinette |
 | `busy5m.bin` | 758 o | `a9ead8d0fe547b902336dae6a2adde59` | Tâche occupée — test multitâche (5 Mo) |
